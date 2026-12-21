@@ -11,7 +11,7 @@ require (
 	github.com/emersion/go-smtp v0.26.0
 	github.com/microcosm-cc/bluemonday v1.0.27
 	github.com/wailsapp/wails/v3 v3.1.0
-	github.com/zalando/go-keyring v0.2.8
+	github.com/zalando/go-keyring v0.2.9
 	golang.org/x/net v0.62.0
 	golang.org/x/oauth2 v0.36.0
 	modernc.org/sqlite v1.62.0
